@@ -11,4 +11,5 @@ Building with GUI allows one to run Ontobuilder independently without using ORE 
 
 # Building with maven
 
-Use the **maven** branch. Run `mvn process-resources` and then `mvn test`.
+Use the **maven** branch. Run `mvn process-resources` and then `mvn test` to test the setup. 
+To build the jars use `mvn package` from each module you want to build, starting with the core module. The resulting jars will be in the target folder. 
